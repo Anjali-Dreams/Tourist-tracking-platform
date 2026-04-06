@@ -1,0 +1,138 @@
+.trust-network-section {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.section-title-small {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-title-small::before {
+    content: '🛡️';
+    font-size: 1.5rem;
+}
+
+.helpers-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.helper-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--glass-border);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.helper-card:hover {
+    transform: translateX(5px);
+    border-color: var(--secondary-color);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.helper-main {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.helper-icon {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.helper-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.helper-name {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--white);
+}
+
+.helper-type {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.badge-indicator {
+    padding: 6px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.badge-indicator.government {
+    background: rgba(37, 99, 235, 0.2);
+    border-color: #2563eb;
+}
+
+.badge-indicator.embassy {
+    background: rgba(220, 38, 38, 0.2);
+    border-color: #dc2626;
+}
+
+.helper-details {
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.helper-details p {
+    margin: 6px 0;
+}
+
+.helper-details strong {
+    color: var(--white);
+}
+
+.status-available {
+    color: #10b981;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+.no-data {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    text-align: center;
+    font-style: italic;
+    background: rgba(0,0,0,0.2);
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px dashed var(--glass-border);
+}

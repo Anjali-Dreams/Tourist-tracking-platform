@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: tourist-tracking-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: FRONTEND_URL
+        value: "https://your-vercel-app-url.vercel.app" # Replace with your deployed Vercel URL
+      - key: MONGO_URI
+        sync: false # Ensure you set this in Render Dashboard
+      - key: JWT_SECRET
+        sync: false # Ensure you set this in Render Dashboard
